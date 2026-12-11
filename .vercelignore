@@ -1,0 +1,14 @@
+.aistudio/
+.vercel/
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+public/assets/aistudio/PRD_*.pdf
+public/assets/aistudio/ProfilWebsite*.pdf
+public/assets/aistudio/Tangkapan_Layar_*.png
